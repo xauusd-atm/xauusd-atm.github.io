@@ -1136,7 +1136,7 @@
                 先用模擬帳戶<span class="text-gold-gradient">免費試 1 日</span>
               </h2>
               <p class="text-sm text-gray-300 leading-relaxed mb-5" data-i18n="trial_desc">
-                唔確定啱唔啱自己？填低簡單資料，我哋會經 Telegram 發送 1 日免費 Demo 授權同安裝步驟俾你，親眼睇住機械人喺 MT5 模擬倉點樣開倉平倉，滿意先決定。
+                唔確定啱唔啱自己？填低姓名同 Telegram ID 提交，系統會即刻開啟 Telegram，將你嘅 1 日免費試用申請直接傳俾我哋。親眼睇住機械人喺 MT5 模擬倉點樣開倉平倉，滿意先決定。
               </p>
               <ul class="space-y-2 text-xs sm:text-sm text-gray-400">
                 <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-gold-400"></i> 毋須信用卡，完全免費</li>
@@ -1158,16 +1158,6 @@
                   />
                 </div>
 
-                <div>
-                  <label for="trial-email" class="block text-xs font-semibold text-gray-300 mb-1.5" data-i18n="form_email">電郵地址 *</label>
-                  <input
-                    id="trial-email"
-                    type="email"
-                    required
-                    placeholder="例如：alex@email.com"
-                    class="w-full px-4 py-3 rounded-xl bg-obsidian-900 border border-white/15 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-400 transition-colors"
-                  />
-                </div>
 
                 <div>
                   <label for="trial-tg" class="block text-xs font-semibold text-gray-300 mb-1.5" data-i18n="form_tg">Telegram ID *</label>
@@ -1196,22 +1186,32 @@
                 <div class="w-12 h-12 rounded-full bg-emerald-500/15 border border-emerald-500/35 flex items-center justify-center text-emerald-300 mx-auto">
                   <i data-lucide="check-circle-2" class="w-6 h-6"></i>
                 </div>
-                <h3 class="text-lg font-bold text-white">已整理你嘅 1 日試用申請！</h3>
+                <h3 class="text-lg font-bold text-white" data-i18n="trial_success_title">已開啟 Telegram 對話！</h3>
                 <p id="trial-summary-text" class="text-xs sm:text-sm text-gray-300 leading-relaxed"></p>
                 <div class="flex flex-col sm:flex-row gap-2.5 justify-center pt-1">
+                  <a
+                    id="trial-open-tg-btn"
+                    href="https://t.me/killua_daytrade"
+                    target="_blank"
+                    rel="noopener"
+                    class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold btn-gold inline-flex items-center justify-center gap-2"
+                  >
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    <span data-i18n="trial_open_btn">開啟 Telegram 傳送申請</span>
+                  </a>
                   <button
                     type="button"
                     id="trial-copy-msg-btn"
-                    class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold btn-gold"
+                    class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-gold-200 bg-obsidian-800 border border-gold-400/35 hover:border-gold-300 transition-colors"
                   >
-                    一鍵複製申請訊息發去 Telegram
+                    <span data-i18n="trial_copy_btn">複製申請訊息（備用）</span>
                   </button>
                   <button
                     type="button"
                     id="trial-reset-btn"
                     class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-obsidian-800 border border-white/15 text-gray-300 hover:text-white"
                   >
-                    重新填寫
+                    <span data-i18n="trial_reset_btn">重新填寫</span>
                   </button>
                 </div>
               </div>
@@ -1724,39 +1724,63 @@
       const trialSummaryText = document.getElementById('trial-summary-text');
       const trialCopyMsgBtn = document.getElementById('trial-copy-msg-btn');
       const trialResetBtn = document.getElementById('trial-reset-btn');
+      const trialOpenTgBtn = document.getElementById('trial-open-tg-btn');
       let latestTrialMessage = '';
+      let latestTrialUrl = 'https://t.me/killua_daytrade';
+      let latestTrialName = '';
+      let latestTrialTg = '';
+
+      function isEnglish() {
+        return document.documentElement.lang === 'en';
+      }
+
+      function buildTrialUrl(msg) {
+        return 'https://t.me/killua_daytrade?text=' + encodeURIComponent(msg);
+      }
+
+      function updateTrialSummary(nameVal, tgVal) {
+        if (!trialSummaryText) return;
+        if (isEnglish()) {
+          trialSummaryText.textContent = 'Applicant: ' + nameVal + ' | Telegram: ' + tgVal + '. A Telegram chat has been opened with your application pre-filled — just press Send. If the window did not open, tap “Open Telegram to Send Application” below.';
+        } else {
+          trialSummaryText.textContent = '申請人：' + nameVal + '｜Telegram：' + tgVal + '。已打開 Telegram 對話，訊息已預先填好，你只需撳「傳送」即可完成申請。如果視窗未有彈出，請撳下面「開啟 Telegram 傳送申請」。';
+        }
+      }
 
       if (trialForm) {
         trialForm.addEventListener('submit', function (e) {
           e.preventDefault();
           const nameVal = (document.getElementById('trial-name').value || '').trim();
-          const emailVal = (document.getElementById('trial-email').value || '').trim();
           const tgVal = (document.getElementById('trial-tg').value || '').trim();
 
-          if (!nameVal || !emailVal || !tgVal) {
-            trialError.textContent = '請填齊姓名、電郵地址同 Telegram ID，方便我哋聯絡你發送 1 日試用授權。';
-            trialError.classList.remove('hidden');
-            return;
-          }
-          if (emailVal.indexOf('@') === -1 || emailVal.indexOf('.') === -1) {
-            trialError.textContent = '請輸入有效嘅電郵格式。';
+          if (!nameVal || !tgVal) {
+            trialError.textContent = isEnglish()
+              ? 'Please enter both your name and Telegram ID so we can receive your 1-day demo request.'
+              : '請填齊姓名同 Telegram ID，方便我哋經 Telegram 接收你嘅 1 日試用申請。';
             trialError.classList.remove('hidden');
             return;
           }
 
           trialError.classList.add('hidden');
-          latestTrialMessage = '你好！我想申請xauusd_atm1 日 MT5 模擬帳戶免費試用。\n姓名：' + nameVal + '\n電郵：' + emailVal + '\nTelegram ID：' + tgVal;
-          trialSummaryText.textContent = '申請人：' + nameVal + '｜電郵：' + emailVal + '｜Telegram：' + tgVal + '。由於呢個係純靜態單頁網站，撳下面掣可以一鍵複製申請資料直接發去我哋 Telegram，專人即刻幫你開通！';
+          latestTrialName = nameVal;
+          latestTrialTg = tgVal;
+          latestTrialMessage = '你好！我想申請 xauusd_atm 1 日 MT5 模擬帳戶免費試用。\n姓名：' + nameVal + '\nTelegram ID：' + tgVal;
+          latestTrialUrl = buildTrialUrl(latestTrialMessage);
+          if (trialOpenTgBtn) trialOpenTgBtn.setAttribute('href', latestTrialUrl);
+          updateTrialSummary(nameVal, tgVal);
+          window.open(latestTrialUrl, '_blank');
 
           trialForm.classList.add('hidden');
           trialSuccess.classList.remove('hidden');
-          showToast('已準備好你嘅 1 日試用申請資料！');
+          showToast(isEnglish()
+            ? 'Telegram opened — just press Send in the chat.'
+            : '已開啟 Telegram，請喺對話度撳傳送！');
         });
       }
 
       if (trialCopyMsgBtn) {
         trialCopyMsgBtn.addEventListener('click', function () {
-          copyText(latestTrialMessage, '已複製試用申請訊息，可直接貼去 Telegram 發送！');
+          copyText(latestTrialMessage, isEnglish() ? 'Application text copied. You can paste it in Telegram if needed.' : '已複製試用申請訊息，如視窗未打開可自行貼去 Telegram 發送！');
         });
       }
 
@@ -1913,11 +1937,14 @@
           test_title: '聽下<span class="text-gold-gradient">真實用家</span>點講',
           trial_badge: '零成本親身體驗',
           trial_title: '先用模擬帳戶<span class="text-gold-gradient">免費試 1 日</span>',
-          trial_desc: '唔確定啱唔啱自己？填低簡單資料，我哋會經 Telegram 發送 1 日免費 Demo 授權同安裝步驟俾你，親眼睇住機械人喺 MT5 模擬倉點樣開倉平倉，滿意先決定。',
+          trial_desc: '唔確定啱唔啱自己？填低姓名同 Telegram ID 提交，系統會即刻開啟 Telegram，將你嘅 1 日免費試用申請直接傳俾我哋。親眼睇住機械人喺 MT5 模擬倉點樣開倉平倉，滿意先決定。',
           form_name: '你嘅稱呼 / 姓名 *',
-          form_email: '電郵地址 *',
           form_tg: 'Telegram ID *',
           form_submit: '立即申請 1 日免費試用',
+          trial_success_title: '已開啟 Telegram 對話！',
+          trial_open_btn: '開啟 Telegram 傳送申請',
+          trial_copy_btn: '複製申請訊息（備用）',
+          trial_reset_btn: '重新填寫',
           ref_tag: '推薦獎賞計劃',
           ref_title: '覺得好用？<span class="text-gold-gradient">推薦朋友齊齊賺獎賞</span>',
           ref_sub: '每成功推薦一位朋友開始使用，你同朋友都可以獲得獎賞，詳情可經 Telegram 查詢，推薦人數不設上限！',
@@ -1991,11 +2018,14 @@
           test_title: 'What Our <span class="text-gold-gradient">Traders</span> Say',
           trial_badge: 'Zero-Risk Test Drive',
           trial_title: 'Try Free for <span class="text-gold-gradient">1 Day on Demo</span>',
-          trial_desc: 'Submit your details to receive a 1-day MT5 Demo license via Telegram and watch the bot execute live market conditions before committing.',
+          trial_desc: 'Not sure yet? Enter your name and Telegram ID and submit — we will open Telegram so you can send your 1-day free demo request directly to us. Watch the bot trade on an MT5 demo account before you decide.',
           form_name: 'Your Name *',
-          form_email: 'Email Address *',
           form_tg: 'Telegram ID *',
           form_submit: 'Request 1-Day Free Demo',
+          trial_success_title: 'Telegram Chat Opened!',
+          trial_open_btn: 'Open Telegram to Send Application',
+          trial_copy_btn: 'Copy Application Text (Backup)',
+          trial_reset_btn: 'Fill the Form Again',
           ref_tag: 'Referral Program',
           ref_title: 'Love the Bot? <span class="text-gold-gradient">Refer Friends & Earn Rewards</span>',
           ref_sub: 'When a friend starts using the bot through your referral, you both receive a reward. Message us on Telegram for details — no cap on referrals.',
@@ -2026,6 +2056,8 @@
           const key = el.getAttribute('data-i18n-html');
           if (dict[key]) el.innerHTML = dict[key];
         });
+
+        if (latestTrialName && latestTrialTg) updateTrialSummary(latestTrialName, latestTrialTg);
 
         if (langZhBtn && langEnBtn) {
           if (lang === 'en') {
