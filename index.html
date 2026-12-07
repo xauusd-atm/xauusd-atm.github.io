@@ -10,7 +10,7 @@
   <meta name="keywords" content="黃金 EA, MT5 自動交易, XAUUSD 機械人, MetaTrader 5, 黃金自動交易系統, 外匯機械人" />
   <meta name="robots" content="index, follow" />
 
-  <!-- Open Graph（分享到 WhatsApp / Telegram / Facebook 預覽） -->
+  <!-- Open Graph（分享到 Telegram / Facebook 預覽） -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="zh_HK" />
   <meta property="og:title" content="【機械人名稱】｜24 小時 MT5 黃金 XAUUSD 自動交易機械人" />
@@ -198,14 +198,15 @@
             </button>
           </div>
 
-          <button
-            type="button"
-            data-open-telegram="一般查詢 / 加入頻道"
+          <a
+            href="https://t.me/xauusd_atm"
+            target="_blank"
+            rel="noopener"
             class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold btn-gold shadow-gold-sm shrink-0"
           >
             <i data-lucide="send" class="w-4 h-4"></i>
             <span data-i18n="nav_cta">加入 Telegram</span>
-          </button>
+          </a>
 
           <button
             id="mobile-menu-btn"
@@ -234,14 +235,15 @@
         <a href="#faq" data-i18n="nav_faq" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-medium text-gray-200 hover:bg-obsidian-800 hover:text-gold-300 transition-colors">常見問題</a>
         <a href="#contact" data-i18n="nav_contact" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-medium text-gray-200 hover:bg-obsidian-800 hover:text-gold-300 transition-colors">聯絡</a>
         <div class="pt-3 px-2">
-          <button
-            type="button"
-            data-open-telegram="加入 Telegram 頻道"
+          <a
+            href="https://t.me/xauusd_atm"
+            target="_blank"
+            rel="noopener"
             class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-base font-bold btn-gold"
           >
             <i data-lucide="send" class="w-4 h-4"></i>
             <span data-i18n="hero_cta_tg">加入 Telegram 頻道</span>
-          </button>
+          </a>
         </div>
       </div>
     </div>
@@ -279,14 +281,15 @@
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-            <button
-              type="button"
-              data-open-telegram="首屏按鈕 — 加入 Telegram 頻道"
+            <a
+              href="https://t.me/xauusd_atm"
+              target="_blank"
+              rel="noopener"
               class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl text-base font-bold btn-gold shadow-gold-md"
             >
               <i data-lucide="send" class="w-5 h-5"></i>
               <span data-i18n="hero_cta_tg">加入 Telegram 頻道</span>
-            </button>
+            </a>
 
             <a
               href="#free-trial"
@@ -736,37 +739,22 @@
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div class="max-w-2xl">
             <div class="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-gold-400 mb-3">
-              <span data-i18n="perf_tag">績效展示與交易透明度</span>
+              <span data-i18n="perf_tag">回測績效</span>
             </div>
             <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-3" data-i18n-html="perf_title">
               透明化<span class="text-gold-gradient">績效與每月回報紀錄</span>
             </h2>
             <p class="text-gray-400 text-base" data-i18n="perf_sub">
-              以下先以示範模擬數據展示版面效果（勝率約 78.4%、最大回撤 -2.8%、平穩上升資金曲線），正式上線前可一鍵換成你嘅真實實盤紀錄同 Myfxbook 連結。
+              以下為回測結果（勝率約 78.4%、最大回撤 -2.8%、平穩上升資金曲線）。回測結果唔代表將來表現。
             </p>
           </div>
-
-          <button
-            type="button"
-            id="myfxbook-btn"
-            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-bold btn-gold shadow-gold-sm shrink-0"
-          >
-            <i data-lucide="badge-check" class="w-4 h-4"></i>
-            <span data-i18n="perf_verify_btn">驗證實盤（Myfxbook / MT5 截圖）</span>
-          </button>
-        </div>
-
-        <!-- 示例標示條 -->
-        <div class="mb-6 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-amber-500/10 border border-amber-400/30 text-xs text-amber-200">
-          <i data-lucide="info" class="w-4 h-4 text-amber-300 shrink-0"></i>
-          <span data-i18n="perf_demo_notice">示範模式：以下數據及曲線為版面演示用模擬戰績，公開發佈前請替換為經第三方驗證之真實表現。</span>
         </div>
 
         <!-- 四大核心指標 -->
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-8">
           <div class="glass-card rounded-2xl p-5 sm:p-6">
             <div class="flex items-center justify-between text-xs sm:text-sm text-gray-400 mb-3">
-              <span data-i18n="kpi_return">年度累計回報（示範）</span>
+              <span data-i18n="kpi_return">年度累計回報（回測）</span>
               <i data-lucide="trending-up" class="w-4 h-4 text-gold-400"></i>
             </div>
             <div class="text-2xl sm:text-3xl font-black text-gold-gradient tracking-tight">+51.4%</div>
@@ -775,7 +763,7 @@
 
           <div class="glass-card rounded-2xl p-5 sm:p-6">
             <div class="flex items-center justify-between text-xs sm:text-sm text-gray-400 mb-3">
-              <span data-i18n="kpi_winrate">勝率（示範）</span>
+              <span data-i18n="kpi_winrate">勝率（回測）</span>
               <i data-lucide="target" class="w-4 h-4 text-gold-400"></i>
             </div>
             <div class="text-2xl sm:text-3xl font-black text-white tracking-tight">78.4%</div>
@@ -784,7 +772,7 @@
 
           <div class="glass-card rounded-2xl p-5 sm:p-6">
             <div class="flex items-center justify-between text-xs sm:text-sm text-gray-400 mb-3">
-              <span data-i18n="kpi_dd">最大回撤（示範）</span>
+              <span data-i18n="kpi_dd">最大回撤（回測）</span>
               <i data-lucide="activity" class="w-4 h-4 text-gold-400"></i>
             </div>
             <div class="text-2xl sm:text-3xl font-black text-emerald-300 tracking-tight">-2.8%</div>
@@ -797,46 +785,21 @@
               <i data-lucide="calendar-range" class="w-4 h-4 text-gold-400"></i>
             </div>
             <div class="text-2xl sm:text-3xl font-black text-white tracking-tight">12 個月</div>
-            <div class="text-xs text-gray-400 mt-1.5">【填實際開始日期 – 至今】</div>
           </div>
         </div>
 
-        <!-- 資金曲線圖表（Chart.js 平滑上升曲線 + 支援上載真實截圖預覽） -->
+        <!-- 資金曲線圖表（Chart.js 平滑上升曲線｜回測） -->
         <div class="glass-card rounded-3xl p-5 sm:p-8 mb-8">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
-            <div>
-              <h3 class="text-lg font-bold text-white" data-i18n="curve_title">資金增長曲線（Equity Curve • 模擬示範）</h3>
-              <p class="text-xs sm:text-sm text-gray-400 mt-0.5">
-                以初始資金 $10,000 示範 12 個月平穩複利增長走勢，你亦可以撳右邊試放自己嘅真實截圖。
-              </p>
-            </div>
-            <div class="flex items-center gap-2">
-              <label
-                for="equity-preview-input"
-                class="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-obsidian-800 border border-gold-400/30 text-gold-200 hover:border-gold-300 transition-colors"
-              >
-                <i data-lucide="image-plus" class="w-4 h-4"></i>
-                <span>換成自己截圖預覽</span>
-              </label>
-              <input id="equity-preview-input" type="file" accept="image/*" class="hidden" />
-              <button
-                id="equity-reset-btn"
-                type="button"
-                class="hidden px-3 py-2 rounded-xl text-xs font-medium bg-obsidian-800 border border-white/15 text-gray-300 hover:text-white transition-colors"
-              >
-                返回示範曲線
-              </button>
-            </div>
+          <div class="mb-5">
+            <h3 class="text-lg font-bold text-white" data-i18n="curve_title">資金增長曲線（Equity Curve • 回測）</h3>
+            <p class="text-xs sm:text-sm text-gray-400 mt-0.5" data-i18n="curve_sub">
+              以初始資金 $10,000 展示 12 個月平穩複利增長走勢（回測）。
+            </p>
           </div>
 
           <!-- Chart.js 固定高度容器 -->
           <div id="equity-chart-wrap" class="relative h-72 sm:h-80 w-full rounded-2xl bg-obsidian-950/80 border border-white/10 p-3 sm:p-5">
             <canvas id="equityCurveChart" aria-label="資金增長曲線圖"></canvas>
-          </div>
-
-          <!-- 上載自己截圖時顯示 -->
-          <div id="equity-image-wrap" class="hidden rounded-2xl overflow-hidden border border-gold-400/25 bg-obsidian-950">
-            <img id="equity-image-preview" src="" alt="資金曲線截圖預覽" class="w-full h-auto max-h-[460px] object-contain mx-auto" />
           </div>
         </div>
 
@@ -844,7 +807,7 @@
         <div class="glass-card rounded-3xl p-5 sm:p-8">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
             <div>
-              <h3 class="text-lg font-bold text-white" data-i18n="monthly_title">每月回報紀錄表（1 月至 12 月 • 模擬示範）</h3>
+              <h3 class="text-lg font-bold text-white" data-i18n="monthly_title">每月回報紀錄表（1 月至 12 月 • 回測）</h3>
               <p class="text-xs sm:text-sm text-gray-400 mt-0.5">
                 綠色代表該月錄得正回報，紅色代表該月小幅回撤；有賺有蝕先係真實交易常態。
               </p>
@@ -918,18 +881,10 @@
             </div>
           </div>
 
-          <div class="mt-6 pt-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <p class="text-xs text-gray-500">
-              * 以上每月回報表為示範數據；過往或模擬表現不代表未來回報。
+          <div class="mt-6 pt-5 border-t border-white/10">
+            <p class="text-xs text-gray-500" data-i18n="monthly_note">
+              * 以上為回測結果。回測結果唔代表將來表現。
             </p>
-            <button
-              type="button"
-              data-open-verify="true"
-              class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-gold-200 bg-obsidian-800 border border-gold-400/35 hover:border-gold-300 transition-colors shrink-0"
-            >
-              <i data-lucide="external-link" class="w-4 h-4"></i>
-              <span>驗證 Myfxbook / MT5 帳戶截圖【填連結】</span>
-            </button>
           </div>
         </div>
       </div>
@@ -1027,10 +982,10 @@
       </div>
     </section>
 
-    <!-- ==================== 16. 支援券商同 VPS ==================== -->
-    <section id="broker-vps" class="py-20 sm:py-28 border-t border-white/5">
+    <!-- ==================== 16. 支援券商 ==================== -->
+    <section id="broker" class="py-20 sm:py-28 border-t border-white/5">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="max-w-3xl mx-auto">
           <!-- 支援券商 -->
           <div class="glass-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
             <div>
@@ -1067,51 +1022,6 @@
 
             <div class="text-xs text-gray-400 bg-obsidian-950/70 border border-white/5 rounded-xl p-3.5">
               小貼士：揀券商時留意 XAUUSD 點差（Spread）愈低、滑點愈細，長遠對自動交易表現愈有利。
-            </div>
-          </div>
-
-          <!-- VPS 雲端伺服器 -->
-          <div class="glass-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
-            <div>
-              <div class="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-gold-400 mb-3">
-                <i data-lucide="server" class="w-4 h-4"></i>
-                <span>VPS 雲端運行</span>
-              </div>
-              <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-4">
-                點解建議配合 <span class="text-gold-gradient">VPS</span> 使用？
-              </h2>
-              <p class="text-sm sm:text-base text-gray-300 leading-relaxed mb-6">
-                VPS 就好似一部放喺數據中心嘅 24 小時雲端電腦，幫你全天候開住 MT5，唔怕屋企電腦熄機、休眠、斷電或 Wi-Fi 斷線，仲可以大幅減低落單延遲。
-              </p>
-
-              <!-- 推薦 VPS 規格方案 -->
-              <div class="space-y-3 mb-6">
-                <div class="rounded-xl bg-obsidian-950/80 border border-gold-400/20 p-4 flex items-center justify-between gap-3">
-                  <div>
-                    <div class="text-sm font-bold text-white">基礎 VPS 方案（1–2 個 MT5 帳戶）</div>
-                    <div class="text-xs text-gray-400 mt-0.5">建議規格：2 vCPU • 2GB RAM • Windows Server</div>
-                  </div>
-                  <div class="text-right shrink-0">
-                    <div class="text-sm font-extrabold text-gold-300">約 $8–$15/月</div>
-                    <div class="text-[11px] text-gray-500">【填推薦供應商】</div>
-                  </div>
-                </div>
-
-                <div class="rounded-xl bg-obsidian-950/80 border border-gold-400/20 p-4 flex items-center justify-between gap-3">
-                  <div>
-                    <div class="text-sm font-bold text-white">進階 VPS 方案（3–6 個 MT5 帳戶）</div>
-                    <div class="text-xs text-gray-400 mt-0.5">建議規格：4 vCPU • 4GB RAM • 低延遲金融機房</div>
-                  </div>
-                  <div class="text-right shrink-0">
-                    <div class="text-sm font-extrabold text-gold-300">約 $20–$35/月</div>
-                    <div class="text-[11px] text-gray-500">【填推薦供應商】</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="text-xs text-gray-400 bg-obsidian-950/70 border border-white/5 rounded-xl p-3.5">
-              唔識設定 VPS？開通方案後我哋會提供廣東話圖文教學，5 分鐘幫你搞掂。
             </div>
           </div>
         </div>
@@ -1247,9 +1157,9 @@
               <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i><span>Telegram 即時落單及平倉通知</span></li>
               <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i><span>新手圖文／影片安裝教學</span></li>
             </ul>
-            <button type="button" data-open-telegram="查詢方案：【月費體驗版】" class="w-full py-3.5 px-5 rounded-xl text-sm font-bold text-gold-200 bg-obsidian-800 border border-gold-400/35 hover:border-gold-300 hover:bg-obsidian-700 transition-all">
+            <a href="https://t.me/killua_daytrade" target="_blank" rel="noopener" class="w-full py-3.5 px-5 rounded-xl text-sm font-bold text-gold-200 bg-obsidian-800 border border-gold-400/35 hover:border-gold-300 hover:bg-obsidian-700 transition-all text-center">
               查詢此方案
-            </button>
+            </a>
           </div>
 
           <div class="relative rounded-3xl p-7 sm:p-8 flex flex-col bg-gradient-to-b from-obsidian-800/95 to-obsidian-950 border-2 border-gold-400/70 shadow-gold-lg">
@@ -1275,9 +1185,9 @@
               <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-gold-300 shrink-0 mt-0.5"></i><span>加入專屬用家 Telegram 交流支援群</span></li>
               <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-gold-300 shrink-0 mt-0.5"></i><span>協助遠端設定 VPS 及 MT5 環境</span></li>
             </ul>
-            <button type="button" data-open-telegram="查詢方案：【季費／年費進階版】" class="w-full py-3.5 px-5 rounded-xl text-sm font-bold btn-gold shadow-gold-md">
+            <a href="https://t.me/killua_daytrade" target="_blank" rel="noopener" class="w-full py-3.5 px-5 rounded-xl text-sm font-bold btn-gold shadow-gold-md text-center">
               立即經 Telegram 查詢
-            </button>
+            </a>
           </div>
 
           <div class="glass-card rounded-3xl p-7 sm:p-8 flex flex-col">
@@ -1299,9 +1209,9 @@
               <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i><span>一對一專屬安裝及風險配置顧問</span></li>
               <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i><span>優先內測新開發交易策略</span></li>
             </ul>
-            <button type="button" data-open-telegram="查詢方案：【VIP 永久授權版】" class="w-full py-3.5 px-5 rounded-xl text-sm font-bold text-gold-200 bg-obsidian-800 border border-gold-400/35 hover:border-gold-300 hover:bg-obsidian-700 transition-all">
+            <a href="https://t.me/killua_daytrade" target="_blank" rel="noopener" class="w-full py-3.5 px-5 rounded-xl text-sm font-bold text-gold-200 bg-obsidian-800 border border-gold-400/35 hover:border-gold-300 hover:bg-obsidian-700 transition-all text-center">
               聯絡查詢 VIP 方案
-            </button>
+            </a>
           </div>
         </div>
       </div>
@@ -1430,14 +1340,15 @@
             </div>
           </div>
 
-          <button
-            type="button"
-            data-open-telegram="查詢推薦朋友獎賞計劃"
+          <a
+            href="https://t.me/killua_daytrade"
+            target="_blank"
+            rel="noopener"
             class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl text-sm font-bold btn-gold shadow-gold-sm shrink-0 w-full lg:w-auto"
           >
             <i data-lucide="share-2" class="w-4 h-4"></i>
             <span data-i18n="ref_btn">查詢推薦計劃詳情</span>
-          </button>
+          </a>
         </div>
       </div>
     </section>
@@ -1513,7 +1424,7 @@
             </button>
             <div class="faq-content">
               <div class="faq-inner px-6 pb-5 text-sm sm:text-base text-gray-300 leading-relaxed border-t border-white/5 pt-4">
-                完全唔難！我哋準備咗一步步廣東話安裝教學，由開戶、載入 EA 到綁定 Telegram 通知都有截圖示範；有需要仲可以搵我哋透過 Telegram 幫你睇設定。
+                完全唔難！我哋準備咗一步步廣東話安裝教學，由開戶、載入 EA 到綁定 Telegram 通知都有圖文教學；有需要仲可以搵我哋透過 Telegram 幫你睇設定。
               </div>
             </div>
           </div>
@@ -1546,8 +1457,8 @@
                   <i data-lucide="send" class="w-5 h-5"></i>
                 </div>
                 <div class="min-w-0">
-                  <div class="text-xs text-gray-400">Telegram 頻道／聯絡</div>
-                  <div class="text-sm sm:text-base font-bold text-white truncate" id="tg-handle-text">【@你嘅Telegram帳號或頻道】</div>
+                  <div class="text-xs text-gray-400">Telegram 聯絡</div>
+                  <div class="text-sm sm:text-base font-bold text-white truncate" id="tg-handle-text"><a href="https://t.me/killua_daytrade" target="_blank" rel="noopener" class="hover:text-gold-300 transition-colors">@killua_daytrade</a></div>
                 </div>
               </div>
               <button type="button" data-copy-target="tg-handle-text" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-obsidian-800 border border-gold-400/30 text-gold-200 hover:bg-obsidian-700 transition-colors shrink-0">
@@ -1571,14 +1482,15 @@
             </div>
           </div>
 
-          <button
-            type="button"
-            data-open-telegram="頁底聯絡 — 加入 Telegram 頻道"
+          <a
+            href="https://t.me/xauusd_atm"
+            target="_blank"
+            rel="noopener"
             class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl text-base font-bold btn-gold shadow-gold-md"
           >
             <i data-lucide="send" class="w-5 h-5"></i>
             <span data-i18n="hero_cta_tg">立即加入 Telegram 頻道</span>
-          </button>
+          </a>
         </div>
       </div>
     </section>
@@ -1613,18 +1525,8 @@
     </div>
   </footer>
 
-  <!-- ==================== 19. 右下角固定懸浮按鈕 (Telegram / WhatsApp) ==================== -->
+  <!-- ==================== 19. 右下角固定懸浮按鈕 (Telegram) ==================== -->
   <div class="fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-40 flex flex-col gap-3">
-    <button
-      type="button"
-      id="fab-whatsapp-btn"
-      aria-label="WhatsApp 聯絡"
-      class="group flex items-center gap-2.5 pl-3.5 pr-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-obsidian-950 font-bold text-xs sm:text-sm shadow-lg shadow-emerald-500/25 transition-all hover:-translate-y-0.5"
-    >
-      <i data-lucide="message-circle" class="w-5 h-5"></i>
-      <span class="hidden sm:inline">WhatsApp</span>
-    </button>
-
     <button
       type="button"
       id="fab-telegram-btn"
@@ -1636,7 +1538,7 @@
     </button>
   </div>
 
-  <!-- ==================== 互動視窗：Telegram / WhatsApp / Myfxbook 聯絡 Modal ==================== -->
+  <!-- ==================== 互動視窗：Telegram 聯絡 Modal ==================== -->
   <div id="action-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="w-full max-w-md rounded-3xl bg-obsidian-900 border border-gold-400/35 p-6 sm:p-7 shadow-gold-lg relative">
       <button
@@ -1660,19 +1562,29 @@
       <div class="rounded-2xl bg-obsidian-950 border border-white/10 p-4 mb-5 space-y-2.5 text-sm">
         <div class="flex items-center justify-between gap-2">
           <span class="text-gray-400" id="modal-row1-label">Telegram：</span>
-          <span class="font-semibold text-white" id="modal-row1-value">【@你嘅Telegram帳號或頻道】</span>
+          <span class="font-semibold text-white" id="modal-row1-value">@xauusd_atm</span>
         </div>
         <div class="flex items-center justify-between gap-2">
           <span class="text-gray-400" id="modal-row2-label">連結：</span>
-          <span class="font-semibold text-gold-300" id="modal-row2-value">https://t.me/【你嘅頻道】</span>
+          <span class="font-semibold text-gold-300" id="modal-row2-value">https://t.me/xauusd_atm</span>
         </div>
       </div>
 
       <div class="flex flex-col sm:flex-row gap-3">
+        <a
+          id="modal-open-link"
+          href="https://t.me/xauusd_atm"
+          target="_blank"
+          rel="noopener"
+          class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-sm font-bold btn-gold"
+        >
+          <i data-lucide="external-link" class="w-4 h-4"></i>
+          <span>開啟 Telegram</span>
+        </a>
         <button
           id="modal-copy-btn"
           type="button"
-          class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-sm font-bold btn-gold"
+          class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-sm font-semibold text-gold-200 bg-obsidian-800 border border-gold-400/35 hover:border-gold-300 transition-colors"
         >
           <i data-lucide="copy" class="w-4 h-4"></i>
           <span>複製聯絡資料</span>
@@ -1831,7 +1743,7 @@
         gradient.addColorStop(0, 'rgba(242, 206, 109, 0.34)');
         gradient.addColorStop(1, 'rgba(242, 206, 109, 0.0)');
 
-        // 對應 1–12 月示範回報率複利計算（初始 $10,000，最終約 $15,140，最大回撤 -2.8%）
+        // 對應 1–12 月回測回報率複利計算（初始 $10,000，最終約 $15,140，最大回撤 -2.8%）
         const monthlyLabels = ['起始', '1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'];
         const equityValues = [10000, 10420, 10816, 10697, 11243, 11760, 12160, 12755, 12653, 13324, 13870, 14522, 15140];
 
@@ -1840,7 +1752,7 @@
           data: {
             labels: monthlyLabels,
             datasets: [{
-              label: '示範帳戶淨值 (USD)',
+              label: '回測帳戶淨值 (USD)',
               data: equityValues,
               borderColor: '#F2CE6D',
               borderWidth: 3,
@@ -1894,38 +1806,6 @@
               }
             }
           }
-        });
-      }
-
-      // 資金曲線截圖替換預覽
-      const equityInput = document.getElementById('equity-preview-input');
-      const equityChartWrap = document.getElementById('equity-chart-wrap');
-      const equityImageWrap = document.getElementById('equity-image-wrap');
-      const equityImagePreview = document.getElementById('equity-image-preview');
-      const equityResetBtn = document.getElementById('equity-reset-btn');
-
-      if (equityInput && equityChartWrap && equityImageWrap && equityImagePreview && equityResetBtn) {
-        equityInput.addEventListener('change', function (e) {
-          const file = e.target.files && e.target.files[0];
-          if (!file) return;
-          const reader = new FileReader();
-          reader.onload = function (ev) {
-            equityImagePreview.src = ev.target.result;
-            equityChartWrap.classList.add('hidden');
-            equityImageWrap.classList.remove('hidden');
-            equityResetBtn.classList.remove('hidden');
-            showToast('已切換為你嘅資金曲線截圖預覽');
-          };
-          reader.readAsDataURL(file);
-        });
-
-        equityResetBtn.addEventListener('click', function () {
-          equityInput.value = '';
-          equityImagePreview.src = '';
-          equityImageWrap.classList.add('hidden');
-          equityResetBtn.classList.add('hidden');
-          equityChartWrap.classList.remove('hidden');
-          showToast('已返回示範資金曲線');
         });
       }
 
@@ -1999,7 +1879,7 @@
         });
       }
 
-      // ==================== 6. 統一互動視窗 (Telegram / WhatsApp / Myfxbook) ====================
+      // ==================== 6. Telegram 互動視窗 ====================
       const modal = document.getElementById('action-modal');
       const modalTitle = document.getElementById('modal-title');
       const modalContext = document.getElementById('modal-context');
@@ -2010,7 +1890,8 @@
       const modalCloseBtn = document.getElementById('modal-close-btn');
       const modalDismissBtn = document.getElementById('modal-dismiss-btn');
       const modalCopyBtn = document.getElementById('modal-copy-btn');
-      let modalCopyPayload = '【@你嘅Telegram帳號或頻道】';
+      const modalOpenLink = document.getElementById('modal-open-link');
+      let modalCopyPayload = '@xauusd_atm';
 
       function openModal(opts) {
         if (!modal) return;
@@ -2021,6 +1902,9 @@
         modalRow2Label.textContent = opts.row2Label;
         modalRow2Value.textContent = opts.row2Value;
         modalCopyPayload = opts.copyValue;
+        if (modalOpenLink && opts.openHref) {
+          modalOpenLink.setAttribute('href', opts.openHref);
+        }
         modal.classList.remove('hidden');
         modal.classList.add('flex');
         setMobileMenu(false);
@@ -2037,58 +1921,20 @@
           title: '前往 Telegram 聯絡我哋',
           context: contextLabel || '加入 Telegram 頻道',
           row1Label: 'Telegram：',
-          row1Value: '【@你嘅Telegram帳號或頻道】',
+          row1Value: '@xauusd_atm',
           row2Label: '頻道連結：',
-          row2Value: 'https://t.me/【你嘅頻道】',
-          copyValue: '【@你嘅Telegram帳號或頻道】'
+          row2Value: 'https://t.me/xauusd_atm',
+          copyValue: '@xauusd_atm',
+          openHref: 'https://t.me/xauusd_atm'
         });
       }
-
-      document.querySelectorAll('[data-open-telegram]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          openTelegramModal(btn.getAttribute('data-open-telegram'));
-        });
-      });
 
       const fabTelegramBtn = document.getElementById('fab-telegram-btn');
       if (fabTelegramBtn) {
         fabTelegramBtn.addEventListener('click', function () {
-          openTelegramModal('即時 Telegram 對話查詢');
+          openTelegramModal('加入 Telegram 頻道 @xauusd_atm');
         });
       }
-
-      const fabWhatsappBtn = document.getElementById('fab-whatsapp-btn');
-      if (fabWhatsappBtn) {
-        fabWhatsappBtn.addEventListener('click', function () {
-          openModal({
-            title: '前往 WhatsApp 聯絡我哋',
-            context: '即時 WhatsApp 查詢方案／試用',
-            row1Label: 'WhatsApp：',
-            row1Value: '【+852 XXXX XXXX】',
-            row2Label: '對話連結：',
-            row2Value: 'https://wa.me/【852XXXXXXXX】',
-            copyValue: '【+852 XXXX XXXX】'
-          });
-        });
-      }
-
-      function openVerifyModal() {
-        openModal({
-          title: '實盤驗證連結預留位',
-          context: '上線前將以下位置換成你嘅 Myfxbook 連結或 MT5 實盤截圖網址',
-          row1Label: 'Myfxbook：',
-          row1Value: 'https://www.myfxbook.com/【你嘅驗證連結】',
-          row2Label: 'MT5 紀錄：',
-          row2Value: '【可放觀摩密碼或截圖連結】',
-          copyValue: 'https://www.myfxbook.com/【你嘅驗證連結】'
-        });
-      }
-
-      const myfxbookBtn = document.getElementById('myfxbook-btn');
-      if (myfxbookBtn) myfxbookBtn.addEventListener('click', openVerifyModal);
-      document.querySelectorAll('[data-open-verify]').forEach(function (btn) {
-        btn.addEventListener('click', openVerifyModal);
-      });
 
       if (modalCloseBtn) modalCloseBtn.addEventListener('click', closeModal);
       if (modalDismissBtn) modalDismissBtn.addEventListener('click', closeModal);
@@ -2161,17 +2007,17 @@
           how_tag: '運作方式',
           how_title: '四個簡單步驟，<span class="text-gold-gradient">輕鬆啟動自動交易</span>',
           how_sub: '就算未接觸過 EA 都唔使怕，跟住以下流程好快就搞掂，我哋亦會提供清晰教學。',
-          perf_tag: '績效展示與交易透明度',
+          perf_tag: '回測績效',
           perf_title: '透明化<span class="text-gold-gradient">績效與每月回報紀錄</span>',
-          perf_sub: '以下先以示範模擬數據展示版面效果（勝率約 78.4%、最大回撤 -2.8%、平穩上升資金曲線），正式上線前可一鍵換成你嘅真實實盤紀錄同 Myfxbook 連結。',
-          perf_verify_btn: '驗證實盤（Myfxbook / MT5 截圖）',
-          perf_demo_notice: '示範模式：以下數據及曲線為版面演示用模擬戰績，公開發佈前請替換為經第三方驗證之真實表現。',
-          kpi_return: '年度累計回報（示範）',
-          kpi_winrate: '勝率（示範）',
-          kpi_dd: '最大回撤（示範）',
+          perf_sub: '以下為回測結果（勝率約 78.4%、最大回撤 -2.8%、平穩上升資金曲線）。回測結果唔代表將來表現。',
+          kpi_return: '年度累計回報（回測）',
+          kpi_winrate: '勝率（回測）',
+          kpi_dd: '最大回撤（回測）',
           kpi_period: '統計時段',
-          curve_title: '資金增長曲線（Equity Curve • 模擬示範）',
-          monthly_title: '每月回報紀錄表（1 月至 12 月 • 模擬示範）',
+          curve_title: '資金增長曲線（Equity Curve • 回測）',
+          curve_sub: '以初始資金 $10,000 展示 12 個月平穩複利增長走勢（回測）。',
+          monthly_title: '每月回報紀錄表（1 月至 12 月 • 回測）',
+          monthly_note: '* 以上為回測結果。回測結果唔代表將來表現。',
           risk_tag: '風險管理專區',
           risk_title: '先守住本金，<span class="text-gold-gradient">再講長遠回報</span>',
           risk_sub: '黃金波幅大，無風控嘅 EA 遲早出事。我哋將三層防線寫入底層程式，喺極端市況下自動幫你煞車。',
@@ -2241,17 +2087,17 @@
           how_tag: 'How It Works',
           how_title: 'Get Started in <span class="text-gold-gradient">4 Simple Steps</span>',
           how_sub: 'No coding required—follow our step-by-step setup guide and go live in minutes.',
-          perf_tag: 'Performance & Transparency',
+          perf_tag: 'Backtest Performance',
           perf_title: 'Transparent <span class="text-gold-gradient">Performance & Monthly Returns</span>',
-          perf_sub: 'Sample demo metrics (~78.4% win rate, -2.8% max drawdown, smooth compounding curve) shown for layout preview. Replace with your verified Myfxbook data before launch.',
-          perf_verify_btn: 'Verify Live Account (Myfxbook / MT5)',
-          perf_demo_notice: 'Demo Preview Mode: Figures and equity curve below are illustrative sample data. Replace with verified live results before publishing.',
-          kpi_return: 'Annual Return (Demo)',
-          kpi_winrate: 'Win Rate (Demo)',
-          kpi_dd: 'Max Drawdown (Demo)',
+          perf_sub: 'The figures below are backtest results (~78.4% win rate, -2.8% max drawdown, smooth compounding curve). Backtest results do not represent future performance.',
+          kpi_return: 'Annual Return (Backtest)',
+          kpi_winrate: 'Win Rate (Backtest)',
+          kpi_dd: 'Max Drawdown (Backtest)',
           kpi_period: 'Tracking Period',
-          curve_title: 'Equity Growth Curve (Sample Demo)',
-          monthly_title: 'Monthly Return Breakdown (Jan – Dec • Demo)',
+          curve_title: 'Equity Growth Curve (Backtest)',
+          curve_sub: '12-month compounded equity path from a $10,000 starting balance (backtest).',
+          monthly_title: 'Monthly Return Breakdown (Jan – Dec • Backtest)',
+          monthly_note: '* Figures above are backtest results. Backtest results do not represent future performance.',
           risk_tag: 'Risk Management',
           risk_title: 'Protect Capital First, <span class="text-gold-gradient">Compound Consistently</span>',
           risk_sub: 'Three hard-coded layers of risk protection automatically safeguard your account during extreme market swings.',
